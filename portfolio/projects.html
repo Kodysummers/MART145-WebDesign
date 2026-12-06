@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Kody Summers</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-inverse" aria-label="Main navigation">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <a class="navbar-brand" href="index.html">Kody's Portfolio</a>
+                <button class="navbar-toggle" type="button" data-toggle="collapse"
+                        data-target="#main-menu" aria-controls="main-menu"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse" id="main-menu">
+                <ul class="nav navbar-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="active"><a href="projects.html" aria-current="page">Projects</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Photography Gallery</a></li>
+                    <li><a href="resume.html">Résumé</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container project-page">
+        <header class="jumbotron text-center">
+            <h1>My Projects</h1>
+            <p>A national park guide, a photography portfolio, and a translator I wrote in Python.</p>
+        </header>
+
+        <!-- The original assignments are one folder up from this page. -->
+        <article class="project-entry">
+            <h2>National Park Dashboard</h2>
+            <p>For my five-page website assignment, I built a guide to Glacier,
+                Yellowstone, and Grand Teton. Each park has its own page, and visitors
+                can use the checklist while planning a trip.</p>
+            <a class="btn btn-default" href="../fivepagews/index.html">Visit the park dashboard</a>
+        </article>
+
+        <article class="project-entry">
+            <h2>Bootstrap Portfolio</h2>
+            <p>I used Bootstrap to build my earlier professional portfolio. Its home
+                page brings my interests, education, work experience, and career goals
+                into one row on a wide screen. On a phone, the columns stack so each
+                section has room to breathe.</p>
+            <a class="btn btn-default" href="../bootstrapws/index.html">Open my Bootstrap portfolio</a>
+        </article>
+
+        <article class="project-entry">
+            <h2>Imagery Examples</h2>
+            <p>I collected my outdoor photographs into a gallery for my Bootstrap site.
+                The lake reflection and mountain photos are two of my favorites.
+                Displaying them in rows lets visitors look through several shots at a time.</p>
+            <a class="btn btn-default" href="../bootstrapws/gallery.html">View my photography gallery</a>
+        </article>
+
+        <article class="project-entry">
+            <h2>Python Morse Code Interpreter</h2>
+            <p>For computer science, I wrote a program that translates letters and
+                numbers into Morse code and decodes Morse code back into text.</p>
+            <a class="btn btn-default" href="../bootstrapws/morse-code.py" download>Download my Python program</a>
+
+            <details id="morse-example">
+                <summary>See how my program handles the word HI</summary>
+                <p>H is four dots and I is two. My program adds three spaces between
+                    the letters so the decoder knows where H ends and I begins.</p>
+                <pre><code>....   ..</code></pre>
+            </details>
+        </article>
+
+        <section class="project-entry">
+            <h2>New Feature: Expandable Project Notes</h2>
+            <p>For this portfolio, I added a note you can open and close on the Morse
+                code project. I used the HTML elements <code>&lt;details&gt;</code> and
+                <code>&lt;summary&gt;</code> so the example opens right on the page.</p>
+            <a class="btn btn-default" href="#morse-example">Try the expandable example</a>
+        </section>
+    </main>
+
+    <footer class="text-center">
+        <p>&copy; 2026 Kody Summers</p>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>
